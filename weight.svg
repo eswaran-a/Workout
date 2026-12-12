@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320">
+<defs>
+<linearGradient id="rim" x2="0" y2="1">
+<stop stop-color="#a7b493"/><stop offset=".025" stop-color="#333934"/><stop offset=".12" stop-color="#50554f"/><stop offset=".24" stop-color="#2a2e2c"/><stop offset=".52" stop-color="#121514"/><stop offset=".75" stop-color="#060707"/><stop offset=".96" stop-color="#181a18"/><stop offset="1" stop-color="#41463e"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#1b201d"/><stop offset=".13" stop-color="#939a90"/><stop offset=".23" stop-color="white"/><stop offset=".4" stop-color="#525650"/><stop offset=".65" stop-color="#101410"/><stop offset=".87" stop-color="#888f83"/><stop offset="1" stop-color="#101311"/></linearGradient>
+<linearGradient id="face" x2=".85" y2=".8"><stop stop-color="#4c514a"/><stop offset=".55" stop-color="#202420"/><stop offset="1" stop-color="#090b0b"/></linearGradient>
+<linearGradient id="edge" x2=".25" y2="1"><stop stop-color="#c1ccae"/><stop offset=".32" stop-color="#565c52"/><stop offset=".7" stop-color="#090b09"/><stop offset="1" stop-color="#333734"/></linearGradient>
+<pattern id="grip" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0L5 5M0 5L5 0" stroke="#111" stroke-width=".8"/></pattern>
+<filter id="grain"><feTurbulence baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/><feComposite in2="SourceGraphic" operator="in"/><feBlend in2="SourceGraphic" mode="soft-light"/></filter>
+<g id="disc">
+<path d="M0 -105H48A62 105 0 0 1 48 105H0Z" fill="url(#rim)" stroke="#080a08" stroke-width="2"/>
+<ellipse rx="62" ry="105" fill="url(#face)" stroke="url(#edge)" stroke-width="3"/>
+<ellipse rx="54" ry="93" fill="url(#face)" stroke="#090b09" stroke-width="4"/>
+<ellipse rx="51" ry="90" fill="none" stroke="url(#edge)" stroke-width="2"/>
+</g></defs>
+<g transform="translate(296 160) rotate(-23)">
+<use href="#disc" x="146"/><use href="#disc" x="95"/>
+<ellipse cx="95" rx="33" ry="55" fill="#060806" stroke="url(#edge)" stroke-width="4"/>
+<path d="M-125 -20H95A12 20 0 0 1 95 20H-125Z" fill="url(#steel)"/>
+<path d="M-95 -20H70V20H-95Z" fill="url(#grip)"/>
+<use href="#disc" x="-142"/><use href="#disc" x="-194"/>
+<g transform="translate(-194) scale(.59 1)">
+<circle r="84" stroke="#baf957" stroke-width="4" fill="none"/>
+<circle r="40" fill="#090b09" stroke="url(#edge)" stroke-width="3"/>
+<circle r="31" fill="url(#steel)"/><circle r="24" fill="url(#face)" stroke="#0a0a0a" stroke-width="3"/>
+<g font-family="Arial" font-weight="900" text-anchor="middle" fill="#cbff79"><text y="-49" font-size="31">20</text><text y="68" font-size="23">KG</text><circle cx="-62" r="4"/><circle cx="62" r="4"/></g>
+</g></g></svg>
